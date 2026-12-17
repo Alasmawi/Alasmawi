@@ -1,23 +1,23 @@
 {
- "fetchedAt": "2026-12-17T09:44:45.336Z",
+ "fetchedAt": "2026-12-17T19:44:04.633Z",
  "createdAt": "2024-02-21T12:20:12Z",
  "followers": 1,
  "repos": 34,
  "stars": 2,
- "lastYear": 310,
- "lifetime": 314,
+ "lastYear": 326,
+ "lifetime": 330,
  "years": {
   "2024": 2,
   "2025": 2,
-  "2026": 310
+  "2026": 326
  },
- "commits": 265,
+ "commits": 281,
  "prs": 12,
  "issues": 0,
  "reviews": 0,
  "contributedRepos": 24,
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 6
  },
  "busiest": {
@@ -25,80 +25,80 @@
   "wd": 2,
   "n": 46
  },
- "activeDays": 45,
+ "activeDays": 47,
  "byWeekday": [
-  34,
+  39,
   61,
   111,
   72,
-  20,
+  31,
   3,
   9
  ],
  "languages": [
   {
    "name": "JavaScript",
-   "share": 0.26000458945772387
+   "share": 0.2675919927664786
   },
   {
    "name": "Go",
-   "share": 0.1966501589753885
+   "share": 0.1944013459843655
   },
   {
    "name": "Rust",
-   "share": 0.176391014388251
+   "share": 0.1743738769156814
   },
   {
    "name": "Python",
-   "share": 0.12724051560311425
+   "share": 0.1257854436826865
   },
   {
    "name": "TypeScript",
-   "share": 0.08595368908345843
+   "share": 0.0849707568872967
   },
   {
    "name": "CSS",
-   "share": 0.04304665894655968
+   "share": 0.04303006718476382
   },
   {
    "name": "Vue",
-   "share": 0.03601913864075638
+   "share": 0.035607238099598267
   },
   {
    "name": "PHP",
-   "share": 0.019959973074563868
+   "share": 0.019731718762518457
   },
   {
    "name": "HTML",
-   "share": 0.01602466358834926
+   "share": 0.016240629041672866
   },
   {
    "name": "C",
-   "share": 0.015287386424235857
+   "share": 0.015112565954378454
   },
   {
    "name": "Shell",
-   "share": 0.012916475342779465
+   "share": 0.012768767668906158
   },
   {
    "name": "HCL",
-   "share": 0.007116206597843325
+   "share": 0.007034828490002403
   },
   {
    "name": "Dockerfile",
-   "share": 0.001982127049249605
+   "share": 0.0019594602328003572
   },
   {
    "name": "Makefile",
-   "share": 0.0012707842577432049
+   "share": 0.0012562520744869579
   },
   {
    "name": "Jinja",
-   "share": 0.00009192808861589875
+   "share": 0.00009087683556328759
   },
   {
    "name": "Nix",
-   "share": 0.00004469048136742684
+   "share": 0.000044179418800288426
   }
  ],
  "weeks": [
@@ -2030,7 +2030,7 @@
    {
     "date": "2026-12-13",
     "wd": 0,
-    "n": 0
+    "n": 5
    },
    {
     "date": "2026-12-14",
@@ -2050,19 +2050,19 @@
    {
     "date": "2026-12-17",
     "wd": 4,
-    "n": 0
+    "n": 11
    }
   ]
  ],
  "recent": [
   {
-   "name": "Alasmawi",
-   "pushedAt": "2026-12-16T22:37:37Z",
+   "name": "portfolio",
+   "pushedAt": "2026-12-17T15:54:12Z",
    "lang": "JavaScript"
   },
   {
-   "name": "portfolio",
-   "pushedAt": "2026-11-24T08:16:59Z",
+   "name": "Alasmawi",
+   "pushedAt": "2026-12-17T09:44:46Z",
    "lang": "JavaScript"
   },
   {
